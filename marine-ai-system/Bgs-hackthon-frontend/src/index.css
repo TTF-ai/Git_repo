@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+
+  /* Semantic Theme (Light) */
+  --primary: 0 106 105;
+  --outline-variant: 188 201 200;
+  --surface-dim: 216 218 220;
+  --on-secondary-container: 87 101 123;
+  --surface-tint: 0 106 105;
+  --on-primary: 255 255 255;
+  --surface-container: 236 238 240;
+  --tertiary-fixed: 255 219 203;
+  --primary-container: 14 165 164;
+  --background: 247 249 251;
+  --on-secondary: 255 255 255;
+  --surface-container-high: 230 232 234;
+  --on-primary-fixed-variant: 0 80 79;
+  --inverse-on-surface: 239 241 243;
+  --surface-variant: 224 227 229;
+  --tertiary: 149 73 29;
+  --secondary-container: 213 227 253;
+  --on-tertiary-fixed: 52 17 0;
+  --on-secondary-fixed: 13 28 47;
+  --on-background: 25 28 30;
+  --on-tertiary: 255 255 255;
+  --error: 186 26 26;
+  --on-error-container: 147 0 10;
+  --inverse-primary: 94 217 215;
+  --on-surface-variant: 61 73 73;
+  --on-primary-fixed: 0 32 32;
+  --surface-container-lowest: 255 255 255;
+  --primary-fixed: 125 245 244;
+  --on-error: 255 255 255;
+  --surface-container-low: 242 244 246;
+  --on-tertiary-fixed-variant: 119 50 6;
+  --surface-bright: 247 249 251;
+  --secondary: 81 95 116;
+  --on-secondary-fixed-variant: 58 72 92;
+  --tertiary-fixed-dim: 255 182 146;
+  --surface-container-highest: 224 227 229;
+  --secondary-fixed-dim: 185 199 224;
+  --secondary-fixed: 213 227 253;
+  --inverse-surface: 45 49 51;
+  --on-tertiary-container: 81 30 0;
+  --on-surface: 25 28 30;
+  --outline: 109 122 121;
+  --error-container: 255 218 214;
+  --surface: 247 249 251;
+  --on-primary-container: 0 51 51;
+  --tertiary-container: 216 125 77;
+  --primary-fixed-dim: 94 217 215;
+}
+
+.dark {
+
+  /* Semantic Theme (Dark) */
+  --primary: 94 217 215;
+  --outline-variant: 51 65 85;
+  --surface-dim: 15 23 42;
+  --on-secondary-container: 203 213 225;
+  --surface-tint: 94 217 215;
+  --on-primary: 0 51 51;
+  --surface-container: 30 41 59;
+  --tertiary-fixed: 255 219 203;
+  --primary-container: 0 77 77;
+  --background: 2 6 23;
+  --on-secondary: 0 51 51;
+  --surface-container-high: 51 65 85;
+  --on-primary-fixed-variant: 125 245 244;
+  --inverse-on-surface: 241 245 249;
+  --surface-variant: 30 41 59;
+  --tertiary: 255 182 146;
+  --secondary-container: 0 77 77;
+  --on-tertiary-fixed: 255 219 203;
+  --on-secondary-fixed: 213 227 253;
+  --on-background: 241 245 249;
+  --on-tertiary: 81 30 0;
+  --error: 255 180 171;
+  --on-error-container: 255 218 214;
+  --inverse-primary: 0 106 105;
+  --on-surface-variant: 203 213 225;
+  --on-primary-fixed: 125 245 244;
+  --surface-container-lowest: 2 6 23;
+  --primary-fixed: 14 165 164;
+  --on-error: 105 0 5;
+  --surface-container-low: 15 23 42;
+  --on-tertiary-fixed-variant: 255 219 203;
+  --surface-bright: 51 65 85;
+  --secondary: 185 199 224;
+  --on-secondary-fixed-variant: 213 227 253;
+  --tertiary-fixed-dim: 216 125 77;
+  --surface-container-highest: 71 85 105;
+  --secondary-fixed-dim: 81 95 116;
+  --secondary-fixed: 185 199 224;
+  --inverse-surface: 226 232 240;
+  --on-tertiary-container: 255 219 203;
+  --on-surface: 241 245 249;
+  --outline: 148 163 184;
+  --error-container: 147 0 10;
+  --surface: 2 6 23;
+  --on-primary-container: 125 245 244;
+  --tertiary-container: 119 50 6;
+  --primary-fixed-dim: 14 165 164;
+}
+
+@layer utilities {
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    
+    .scale-98-on-click:active {
+        transform: scale(0.98);
+    }
+    
+    .glass-panel {
+        background: rgb(var(--color-slate-900) / 0.6);
+        backdrop-filter: blur(12px);
+    }
+    
+    .btn-gradient {
+        background: linear-gradient(135deg, var(--primary) 0%, var(--primary-container) 100%);
+    }
+    
+    .editorial-shadow {
+        box-shadow: 0 4px 24px -1px rgba(15, 23, 42, 0.2), 0 2px 8px -1px rgba(15, 23, 42, 0.1);
+    }
+
+    .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: var(--outline-variant);
+        border-radius: 10px;
+    }
+}
