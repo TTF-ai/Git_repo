@@ -1,0 +1,47 @@
+# 🔹 Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 🔹 Virtual Environment
+venv/
+venv1/
+env/
+.venv/
+
+# 🔹 Environment variables (CRITICAL)
+.env
+
+# 🔹 Logs
+*.log
+
+# 🔹 Database
+*.sqlite3
+
+# 🔹 FastAPI / Uvicorn
+*.pid
+
+# 🔹 VS Code / IDE
+.vscode/
+.idea/
+
+# 🔹 OS files
+.DS_Store
+Thumbs.db
+
+# 🔹 Build / cache
+dist/
+build/
+*.egg-info/
+.cache/
+
+# 🔹 Test cache
+.pytest_cache/
+
+# 🔹 Coverage
+.coverage
+htmlcov/
+
+# 🔹 Node (if you use frontend)
+node_modules/
